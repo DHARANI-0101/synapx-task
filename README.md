@@ -98,7 +98,7 @@ synapx-task/
 
 ```bash
 git clone <repo-url>
-cd insurance-claims-processing-agent
+cd synapx task
 ```
 
 ---
@@ -194,7 +194,3 @@ Returns:
 | manual_review.txt | Manual Review      |
 
 ---
-
-# Author
-
-Dharani
