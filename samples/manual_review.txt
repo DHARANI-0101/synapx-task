@@ -1,0 +1,2 @@
+DESCRIPTION OF ACCIDENT:
+Vehicle collision at intersection.

@@ -1,0 +1,8 @@
+POLICY NUMBER: POL777
+
+DATE OF LOSS: 05/11/2026
+
+DESCRIPTION OF ACCIDENT:
+Possible staged accident with inconsistent statements.
+
+ESTIMATE AMOUNT: 40000
